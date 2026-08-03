@@ -1,0 +1,42 @@
+
+services:
+  ollama:
+    build: 
+      context: .
+      dockerfile: Dockerfile.ollama
+    container_name: ollama
+    volumes:
+      - ollama_data:/root/.ollama
+
+  backend:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend_app
+    depends_on:
+      - ollama
+    volumes:
+      # - ./backend:/app # Décommenter pour le développement en local
+      - ./backend/memoires:/app/memoires
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+      # --- AJOUT DES ACCÈS HOSTINGER POUR LA SYNCHRO ---
+      - HOSTINGER_HOST=${HOSTINGER_HOST}
+      - HOSTINGER_USER=${HOSTINGER_USER}
+      - HOSTINGER_PWD=${HOSTINGER_PWD}
+      - HOSTINGER_PORT=${HOSTINGER_PORT}
+      # -------------------------------------------------
+    ports:
+      - "5000:5000"
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    container_name: frontend_app
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+volumes:
+  ollama_data:

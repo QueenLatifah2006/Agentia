@@ -1,0 +1,10 @@
+FROM ollama/ollama
+
+# Copie le script dans l'image
+COPY ./ollama/entrypoint.sh /entrypoint.sh
+
+# Donne les droits d'exécution
+RUN chmod +x /entrypoint.sh
+
+# On s'assure que bash est utilisé
+ENTRYPOINT ["/bin/bash", "/entrypoint.sh"]

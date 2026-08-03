@@ -1,0 +1,122 @@
+.markdown-rag-response {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.9;
+  color: #333;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-h1 {
+  font-size: 2em;
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: 0.3em;
+  margin-top: 1em;
+  margin-bottom: 16px;
+  font-weight: 600;
+
+}
+
+.md-h2 {
+  font-size: 1.5em;
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: 0.3em;
+  margin-top: 1em;
+  margin-bottom: 16px;
+  font-weight: 600;
+
+}
+
+.md-h3 {
+  font-size: 1.25em;
+  margin-top: 1em;
+  margin-bottom: 16px;
+  font-weight: 600;
+  
+}
+
+.md-p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.md-ul, .md-ol {
+  padding-left: 2em;
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.md-li {
+  margin-bottom: 0.5em;
+}
+
+.md-table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  margin-top: 30px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.md-table {
+  border-collapse: collapse;
+  display: table;
+  width: 950px;
+  height: 650px;
+}
+
+.md-th, .md-td {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+  
+}
+
+.md-th {
+  background-color: #f6f8fa;
+  font-weight: 600;
+}
+
+.md-a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.md-a:hover {
+  text-decoration: underline;
+}
+
+.md-strong {
+  font-weight: 700;
+  color: #24292e;
+}
+
+.md-em {
+  font-style: italic;
+}
+
+.md-blockquote {
+  padding: 0 1em;
+  color: #6a737d;
+  border-left: 0.25em solid #dfe2e5;
+  margin: 0 0 16px 0;
+}
+
+.md-code-block {
+  background-color: #f6f8fa;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 85%;
+  line-height: 1.45;
+}
+
+.md-inline-code {
+  background-color: rgba(27,31,35,0.05);
+  border-radius: 3px;
+  padding: 0.2em 0.4em;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 85%;
+}

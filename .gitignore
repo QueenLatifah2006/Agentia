@@ -1,0 +1,22 @@
+# Environnement
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs et OS
+.vscode/
+.idea/
+.DS_Store
+
+# Données locales
+downloads/
+backend/memoires/

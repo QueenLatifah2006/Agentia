@@ -1,0 +1,25 @@
+# Dépendances et environnements
+node_modules/
+venv/
+.venv/
+env/
+
+# Cache et fichiers temporaires
+**/pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Git et Docker
+.git/
+.gitignore
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Dossiers de build
+build/
+dist/
+
+# Eviter d'inclure le frontend s'il est par erreur dans ce dossier
+frontend/
